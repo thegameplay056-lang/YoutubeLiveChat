@@ -1,0 +1,5 @@
+build/
+cmake-build-*/
+out/
+*.geode
+.DS_Store
