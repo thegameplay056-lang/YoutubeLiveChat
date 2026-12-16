@@ -1,0 +1,20 @@
+{
+  "geode": "$GEODE_VERSION",
+  "gd": {
+    "win": "2.2091",
+    "mac": "2.2091"
+  },
+  "id": "dyce.youtube-live-chat",
+  "name": "YouTube Live Chat",
+  "version": "1.0.0",
+  "developer": "Dyce Stanley",
+  "description": "View YouTube livestream chat in an in-game Geometry Dash overlay.",
+  "settings": {
+    "youtube-api-key": {
+      "name": "YouTube Data API key",
+      "description": "Your own YouTube Data API v3 key. Required to load public livestream chat.",
+      "type": "string",
+      "default": ""
+    }
+  }
+}
